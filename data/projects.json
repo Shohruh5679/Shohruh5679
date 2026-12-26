@@ -1,0 +1,154 @@
+[
+  {
+    "id": "taxi_system",
+    "en": {
+      "name": "Xiva Taxi",
+      "url": "https://github.com/Shohruh5679/taxi_system",
+      "scope": "Fare quotes, passenger booking, driver offers, ride-state transitions, GPS updates, and WebSocket notifications in a local taxi MVP.",
+      "stack": "Python, Django REST Framework, PostgreSQL/PostGIS, Redis, Flutter, Docker",
+      "status": "In Development",
+      "demo": null
+    },
+    "uz": {
+      "name": "Xiva Taxi",
+      "url": "https://github.com/Shohruh5679/taxi_system",
+      "scope": "Narx taklifi, safar buyurtmasi, haydovchiga taklif yuborish, safar holatlari, GPS yangilanishlari va WebSocket xabarlari mavjud lokal MVP.",
+      "stack": "Python, Django REST Framework, PostgreSQL/PostGIS, Redis, Flutter, Docker",
+      "status": "Ishlab chiqilmoqda",
+      "demo": null
+    }
+  },
+  {
+    "id": "restoran_pos",
+    "en": {
+      "name": "Restaurant POS",
+      "url": "https://github.com/Shohruh5679/restoran_pos",
+      "scope": "Waiter and admin interfaces; table orders, unit/weight menu items, configurable tax, saved receipts, and reports.",
+      "stack": "Python, Django, SQLite, HTML, CSS, JavaScript",
+      "status": "In Development",
+      "demo": null
+    },
+    "uz": {
+      "name": "Restaurant POS",
+      "url": "https://github.com/Shohruh5679/restoran_pos",
+      "scope": "Ofitsiant va admin panellari; stol buyurtmalari, dona/vaznli taomlar, sozlanadigan soliq, saqlangan cheklar va hisobotlar.",
+      "stack": "Python, Django, SQLite, HTML, CSS, JavaScript",
+      "status": "Ishlab chiqilmoqda",
+      "demo": null
+    }
+  },
+  {
+    "id": "karvonboshi",
+    "en": {
+      "name": "Karvonboshi",
+      "url": "https://github.com/Shohruh5679/karvonboshi",
+      "scope": "Freight and vehicle listings, company membership, deterministic matching, deal transitions, private document access, and audit records.",
+      "stack": "Python, Django REST Framework, SQLite/PostgreSQL, Channels, Celery",
+      "status": "In Development",
+      "demo": null
+    },
+    "uz": {
+      "name": "Karvonboshi",
+      "url": "https://github.com/Shohruh5679/karvonboshi",
+      "scope": "Yuk va transport e’lonlari, kompaniya a’zoligi, qoidalar asosida moslashtirish, bitim holatlari, yopiq hujjatlarga ruxsatli kirish va audit yozuvlari.",
+      "stack": "Python, Django REST Framework, SQLite/PostgreSQL, Channels, Celery",
+      "status": "Ishlab chiqilmoqda",
+      "demo": null
+    }
+  },
+  {
+    "id": "heritage_voise",
+    "en": {
+      "name": "Heritage Voice",
+      "url": "https://github.com/Shohruh5679/heritage_voise",
+      "scope": "Khiva monument catalogue, Uzbek/English/Russian content, device text-to-speech, QR navigation, tours, and local listening history. AI-guide responses are a catalogue-based prototype.",
+      "stack": "Dart, Flutter, Riverpod, Supabase, Hive",
+      "status": "In Development",
+      "demo": null
+    },
+    "uz": {
+      "name": "Heritage Voice",
+      "url": "https://github.com/Shohruh5679/heritage_voise",
+      "scope": "Xiva obidalari katalogi, o‘zbek/ingliz/rus tillari, qurilmadagi TTS, QR orqali ochish, ekskursiyalar va lokal tinglash tarixi. AI gid — katalogga asoslangan prototip.",
+      "stack": "Dart, Flutter, Riverpod, Supabase, Hive",
+      "status": "Ishlab chiqilmoqda",
+      "demo": null
+    }
+  },
+  {
+    "id": "portifolio",
+    "en": {
+      "name": "Personal Portfolio",
+      "url": "https://github.com/Shohruh5679/portifolio",
+      "scope": "Responsive, multilingual project showcase with filtering, expandable project notes, accessibility checks and controllable winter snowfall. Contact uses email and Telegram links.",
+      "stack": "React, TypeScript, Vite, Tailwind CSS, Three.js, Playwright",
+      "status": "Completed — static site",
+      "demo": "https://portifolio-phi-topaz-15.vercel.app/"
+    },
+    "uz": {
+      "name": "Shaxsiy portfolio",
+      "url": "https://github.com/Shohruh5679/portifolio",
+      "scope": "Filtrlar, ochilib-yopiladigan loyiha izohlari, foydalanish qulayligi tekshiruvlari va boshqariladigan qishki qor effektiga ega ko‘p tilli moslashuvchan sayt. Aloqa email va Telegram havolalari orqali.",
+      "stack": "React, TypeScript, Vite, Tailwind CSS, Three.js, Playwright",
+      "status": "Yakunlangan — statik sayt",
+      "demo": "https://portifolio-phi-topaz-15.vercel.app/"
+    }
+  },
+  {
+    "id": "wine-classifier-fastapi",
+    "en": {
+      "name": "Wine Classification API",
+      "url": "https://github.com/Shohruh5679/wine-classifier-fastapi",
+      "scope": "Train a Random Forest on scikit-learn's wine dataset; submit 13 numeric features to a typed FastAPI prediction endpoint.",
+      "stack": "Python, FastAPI, Pydantic, scikit-learn, NumPy, Joblib",
+      "status": "Experimental",
+      "demo": null
+    },
+    "uz": {
+      "name": "Wine Classification API",
+      "url": "https://github.com/Shohruh5679/wine-classifier-fastapi",
+      "scope": "Scikit-learn wine to‘plamida Random Forest o‘qitish; 13 ta sonli belgini FastAPI endpointiga yuborib klassifikatsiya olish.",
+      "stack": "Python, FastAPI, Pydantic, scikit-learn, NumPy, Joblib",
+      "status": "Tajriba",
+      "demo": null
+    }
+  },
+  {
+    "id": "booking_system",
+    "en": {
+      "name": "Xiva Booking / Xiva Bron",
+      "url": "https://github.com/Shohruh5679/booking_system",
+      "scope": "Venue search and filters, sample menus, favourites, and browser-local reservation requests. No real venue booking or server authentication. The live copy is bundled with the portfolio.",
+      "stack": "HTML, CSS, JavaScript, browser storage",
+      "status": "Experimental",
+      "demo": "https://portifolio-phi-topaz-15.vercel.app/demos/xiva-bron/"
+    },
+    "uz": {
+      "name": "Xiva Booking / Xiva Bron",
+      "url": "https://github.com/Shohruh5679/booking_system",
+      "scope": "Maskan qidiruvi va filtrlari, namuna menyular, saralanganlar va brauzerda saqlanadigan bron so‘rovlari. Haqiqiy bron va server autentifikatsiyasi yo‘q. Jonli nusxa portfolio ichida joylangan.",
+      "stack": "HTML, CSS, JavaScript, brauzer xotirasi",
+      "status": "Tajriba",
+      "demo": "https://portifolio-phi-topaz-15.vercel.app/demos/xiva-bron/"
+    }
+  },
+  {
+    "id": "LMS_system",
+    "en": {
+      "name": "Bilim LMS & Billing",
+      "url": "https://github.com/Shohruh5679/LMS_system",
+      "scope": "Role-based course/student APIs, attendance rewards, payment records, a coin shop, and idempotent monthly billing. Frontend integration is partial.",
+      "stack": "Python, Django REST Framework, PostgreSQL, Next.js, TypeScript, Redis, Celery",
+      "status": "In Development",
+      "demo": null
+    },
+    "uz": {
+      "name": "Bilim LMS & Billing",
+      "url": "https://github.com/Shohruh5679/LMS_system",
+      "scope": "Rollarga asoslangan kurs/o‘quvchi API’lari, davomat mukofoti, to‘lov qaydlari, Coin do‘koni va takroriy yechimdan himoyalangan oylik billing. Frontend qisman ulangan.",
+      "stack": "Python, Django REST Framework, PostgreSQL, Next.js, TypeScript, Redis, Celery",
+      "status": "Ishlab chiqilmoqda",
+      "demo": null
+    }
+  }
+]
