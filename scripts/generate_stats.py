@@ -60,7 +60,7 @@ def summarize(pages, today):
         for edge in repo["languages"]["edges"]:
             name = edge["node"]["name"]
             languages[name] += edge["size"]
-            colors[name] = edge["node"]["color"] or "#8b949e"
+            colors[name] = edge["node"]["color"] or "#9ebfd4"
     days = {}
     calendar = first["contributionsCollection"]["contributionCalendar"]
     start = today - timedelta(days=364)
@@ -99,7 +99,7 @@ def streaks(days, today, start):
     return current, longest
 
 
-def text(x, y, value, size=12, color="#8b949e", weight=400):
+def text(x, y, value, size=12, color="#9ebfd4", weight=400):
     return (
         f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" '
         f'font-weight="{weight}">{escape(str(value))}</text>'
@@ -111,10 +111,10 @@ def card(title, description, body, footer):
         '<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" '
         'viewBox="0 0 440 220" role="img" aria-labelledby="title desc">'
         f'<title id="title">{escape(title)}</title><desc id="desc">{escape(description)}</desc>'
-        '<rect x="0.5" y="0.5" width="439" height="219" rx="12" fill="#0d1117" stroke="#303b4b"/>'
+        '<rect x="0.5" y="0.5" width="439" height="219" rx="12" fill="#0a1526" stroke="#29445f"/>'
         '<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif">'
-        + text(22, 32, title, 16, "#e6edf3", 600)
-        + '<rect x="22" y="44" width="28" height="2" rx="1" fill="#58a6ff"/>'
+        + text(22, 32, title, 16, "#eff8ff", 600)
+        + '<rect x="22" y="44" width="28" height="2" rx="1" fill="#8bd5f5"/>'
         + body
         + text(22, 203, footer, 10)
         + '</g></svg>\n'
@@ -133,7 +133,7 @@ def build_cards(data):
         (22, 152, data["followers"], "Followers"),
         (242, 152, contributions, "Contributions in 365 days"),
     ]:
-        overview += text(x, y, value, 27, "#e6edf3", 600) + text(x, y + 19, label, 11)
+        overview += text(x, y, value, 27, "#eff8ff", 600) + text(x, y + 19, label, 11)
 
     totals = data["languages"]
     total = sum(totals.values())
@@ -142,22 +142,22 @@ def build_cards(data):
     for index, name in enumerate(top):
         y = 70 + index * 20
         share = totals[name] / total * 100 if total else 0
-        language_body += text(22, y, name, 11, "#c9d1d9")
-        language_body += '<rect x="152" y="' + str(y - 8) + '" width="204" height="6" rx="3" fill="#21262d"/>'
+        language_body += text(22, y, name, 11, "#c8deee")
+        language_body += '<rect x="152" y="' + str(y - 8) + '" width="204" height="6" rx="3" fill="#18344b"/>'
         language_body += (
             f'<rect x="152" y="{y - 8}" width="{204 * share / 100:.2f}" height="6" '
             f'rx="3" fill="{escape(data["colors"][name], quote=True)}"/>'
         )
-        language_body += text(368, y, f"{share:.1f}%", 11, "#c9d1d9")
+        language_body += text(368, y, f"{share:.1f}%", 11, "#c8deee")
     if not top:
         language_body = text(22, 95, "No public language data available.")
 
     current, longest = streaks(days, today, data["start"])
     streak_body = ""
     for x, value, label in [(22, current, "Current streak"), (242, longest, "Longest in this window")]:
-        streak_body += text(x, 100, f"{value} days", 27, "#e6edf3", 600)
+        streak_body += text(x, 100, f"{value} days", 27, "#eff8ff", 600)
         streak_body += text(x, 124, label, 11)
-    streak_body += text(22, 156, f"{sum(count > 0 for count in days.values())} active days · {contributions} contributions", 12, "#58a6ff")
+    streak_body += text(22, 156, f"{sum(count > 0 for count in days.values())} active days · {contributions} contributions", 12, "#8bd5f5")
     streak_body += text(22, 178, f"Window: {data['start']} to {today}", 11)
 
     # The current week plus its preceding 25 weeks, aligned to GitHub's Sunday.
@@ -172,7 +172,7 @@ def build_cards(data):
                 continue
             count = days.get(day, 0)
             activity_total += count
-            color = "#161b22" if count == 0 else "#0e4429" if count < 3 else "#006d32" if count < 6 else "#26a641" if count < 10 else "#39d353"
+            color = "#14283b" if count == 0 else "#204d6d" if count < 3 else "#327ea1" if count < 6 else "#68bdd8" if count < 10 else "#b0ecfa"
             activity_body += (
                 f'<rect x="{22 + week * 15}" y="{62 + weekday * 14}" width="11" height="11" '
                 f'rx="2" fill="{color}"><title>{day}: {count} contributions</title></rect>'

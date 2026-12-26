@@ -2,11 +2,16 @@
 
 [English](#english) · [O‘zbekcha](#uzbek)
 
-# Hi, I'm Shohruh Yovbosarov 👋
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/winter-banner.png">
+  <img width="960" src="assets/winter-banner.gif" alt="A winter night with gently falling snow. Building with Python.">
+</picture>
+
+# Hi, I'm Shohruh Yovbosarov ❄️
 
 **Python & Django developer.** I build web applications, REST APIs, Telegram bots and practical business tools. 📍 Khiva, Uzbekistan · Exploring FastAPI, AI & machine learning.
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/shohruh_yovbosarov) [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/shakh_developerr) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yovbosarovshohruh1@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portifolio-phi-topaz-15.vercel.app/)
+[![Instagram](https://img.shields.io/badge/Instagram-5966A9?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/shohruh_yovbosarov) [![Telegram](https://img.shields.io/badge/Telegram-247BA7?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/shakh_developerr) [![Email](https://img.shields.io/badge/Email-3E6E95?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yovbosarovshohruh1@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-35528A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portifolio-phi-topaz-15.vercel.app/)
 
 ## 🛠️ What I do
 
@@ -84,17 +89,22 @@ Interested in discussing a project or a learning opportunity? Reach me through:
 
 **[Email](mailto:yovbosarovshohruh1@gmail.com)** · **[Telegram](https://t.me/shakh_developerr)** · **[Instagram](https://instagram.com/shohruh_yovbosarov)** · **[GitHub](https://github.com/Shohruh5679)** · **[Portfolio](https://portifolio-phi-topaz-15.vercel.app/)**
 
----
+<img width="960" src="assets/winter-divider.svg" alt="">
 
 <a id="uzbek"></a>
 
 [English](#english) · [O‘zbekcha](#uzbek)
 
-# Salom, men Shohruh Yovbosarov 👋
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/winter-banner.png">
+  <img width="960" src="assets/winter-banner.gif" alt="Mayin qor yog‘ayotgan qish oqshomi. Python bilan foydali dasturlar yaratish.">
+</picture>
+
+# Salom, men Shohruh Yovbosarov ❄️
 
 **Python va Django dasturchisi.** Web ilovalar, REST API, Telegram botlar va amaliy biznes vositalari yarataman. 📍 Xiva, O‘zbekiston · FastAPI, sun’iy intellekt va mashinaviy o‘rganishni rivojlantiryapman.
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/shohruh_yovbosarov) [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/shakh_developerr) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yovbosarovshohruh1@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portifolio-phi-topaz-15.vercel.app/)
+[![Instagram](https://img.shields.io/badge/Instagram-5966A9?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/shohruh_yovbosarov) [![Telegram](https://img.shields.io/badge/Telegram-247BA7?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/shakh_developerr) [![Email](https://img.shields.io/badge/Email-3E6E95?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yovbosarovshohruh1@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-35528A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portifolio-phi-topaz-15.vercel.app/)
 
 ## 🛠️ Nimalar bilan shug‘ullanaman
 

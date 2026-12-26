@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="28" viewBox="0 0 960 28" role="img" aria-labelledby="title">
+  <title id="title">Winter section divider</title>
+  <defs>
+    <linearGradient id="left"><stop stop-color="#315775" stop-opacity="0"/><stop offset="1" stop-color="#72b4dc"/></linearGradient>
+    <linearGradient id="right"><stop stop-color="#72b4dc"/><stop offset="1" stop-color="#315775" stop-opacity="0"/></linearGradient>
+  </defs>
+  <path d="M0 14H450" stroke="url(#left)"/>
+  <path d="M510 14H960" stroke="url(#right)"/>
+  <g stroke="#93ddfb" stroke-width="1.3" stroke-linecap="round">
+    <path d="M480 5V23M472.2 9.5L487.8 18.5M472.2 18.5L487.8 9.5"/>
+    <path d="M477 7L480 10L483 7M477 21L480 18L483 21"/>
+  </g>
+  <circle cx="461" cy="14" r="1.5" fill="#72b4dc"/>
+  <circle cx="499" cy="14" r="1.5" fill="#72b4dc"/>
+</svg>
