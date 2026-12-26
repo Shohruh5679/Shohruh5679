@@ -67,10 +67,10 @@ Technologies used in the public project code and configuration; this is a practi
 ## GitHub activity
 
 <p align="center">
-  <img width="440" alt="Public GitHub repository statistics; snapshot date is printed on the card" src="assets/overview.svg">
-  <img width="440" alt="Most-used languages by bytes in public non-fork repositories" src="assets/languages.svg">
-  <img width="440" alt="GitHub contribution activity during the last 26 weeks" src="assets/activity.svg">
-  <img width="440" alt="Current and longest contribution streak within the displayed 365-day window" src="assets/streak.svg">
+  <img width="400" alt="Public GitHub repository statistics; snapshot date is printed on the card" src="assets/overview.svg">
+  <img width="400" alt="Most-used languages by bytes in public non-fork repositories" src="assets/languages.svg">
+  <img width="400" alt="GitHub contribution activity during the last 26 weeks" src="assets/activity.svg">
+  <img width="400" alt="Current and longest contribution streak within the displayed 365-day window" src="assets/streak.svg">
 </p>
 
 Cards are stored in this repository and refreshed daily using GitHub's API. Language proportions measure public repository code bytes, not proficiency. Streaks use UTC calendar days; an unfinished current day does not break yesterday's streak. If refresh is unavailable, the last successful snapshot remains visible. The dates and limits are shown on the cards.
@@ -162,10 +162,10 @@ Ochiq loyihalardagi kod va sozlamalarda qo‘llangan vositalar. Bu amaliy texnol
 ## GitHub faolligi
 
 <p align="center">
-  <img width="440" alt="Ochiq GitHub repozitoriylari statistikasi; yangilanish sanasi kartada" src="assets/overview.svg">
-  <img width="440" alt="Ochiq, fork bo‘lmagan repozitoriylarda kod hajmi bo‘yicha tillar" src="assets/languages.svg">
-  <img width="440" alt="So‘nggi 26 haftadagi GitHub faolligi" src="assets/activity.svg">
-  <img width="440" alt="Ko‘rsatilgan 365 kun ichidagi joriy va eng uzun uzluksiz faollik" src="assets/streak.svg">
+  <img width="400" alt="Ochiq GitHub repozitoriylari statistikasi; yangilanish sanasi kartada" src="assets/overview.svg">
+  <img width="400" alt="Ochiq, fork bo‘lmagan repozitoriylarda kod hajmi bo‘yicha tillar" src="assets/languages.svg">
+  <img width="400" alt="So‘nggi 26 haftadagi GitHub faolligi" src="assets/activity.svg">
+  <img width="400" alt="Ko‘rsatilgan 365 kun ichidagi joriy va eng uzun uzluksiz faollik" src="assets/streak.svg">
 </p>
 
 Kartalar shu repozitoriyda saqlanadi va GitHub API orqali har kuni yangilanadi. Til ulushlari bilim darajasini emas, ochiq kodning baytlardagi hajmini bildiradi. Uzluksiz faollik UTC kunlari bo‘yicha hisoblanadi; bugun hali faoliyat bo‘lmasa, kechagi ketma-ketlik saqlanadi. Yangilash ishlamasa, oxirgi muvaffaqiyatli nusxa ko‘rinib turadi. Sanalar va hisob chegaralari kartalarda yozilgan.
